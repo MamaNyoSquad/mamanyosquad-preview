@@ -1,37 +1,27 @@
-_Updated 24 May 2024 UTC_
+![#MamaNyoSquad R&D](md_files/MamaNyoRnD.png)
 
-# #MamaNyoSquad (Preview)
+<div align="center">
 
-_**Enter the universe through the eyes of the Tengu! 💕**_
+  # `mamanyosquad-preview`
 
-This repository contains all of the preview frameworks that might be implemented into upstream (`MamaNyoSquad/mamanyosquad.github.io`)! This is to ensure that the website follows a new "unified" design language that works well with all devices!
+  Web Design Incubation for [#MamaNyoSquad](https://github.com/MamaNyoSquad)
 
-For more information about this change, check out this [Blog](https://mamanyosquad.github.io/blog/20240521).
+  <br>
+  <br>
 
-<img src="https://game.doaxvv.com/production/html/information/img/SDChara/nyotengu_win.png" alt="Nyotengu, the symbol of #MamaNyoSquad" width="190px">
+</div>
 
-## Table of Contents
+## Overview
 
-- [Overview](#overview)
-- [How This Works](#how-this-works)
-- [Contributing to the Project](#contributing-to-the-project)
-- [License](#license)
-
-<hr style="border-top: 4px solid gray">
-
-# Overview
-
-This repository contains a collection of bleeding-edge website iterations which may be applied to our upstream repository [`mamanyosquad.github.io`](https://github.com/MamaNyoSquad/mamanyosquad.github.io), in accordance to the SquadMates' initiative to provide a new "unified" experience across the website.
+This repository contains a collection of bleeding-edge website iterations which may be applied to our upstream repository [`mamanyosquad.github.io`](https://github.com/MamaNyoSquad/mamanyosquad.github.io) (and related repos), in accordance to the SquadMates' initiative to provide a new "unified" experience across the website.
 
 The SquadMates -- both the [G.Mgr](https://github.com/thebelovedmoon) and the [SocWeb Mgr](https://github.com/Ortega082) -- and fellow collaborators can share ideas on how to improve the website, and provide ways to make it livelier.
 
-Note that some web features -- like #MamaNyoSquad Publishing -- are excluded from this collaborative effort as this is under the G.Mgr's discretion.
-
-# How This Works
+## How This Works
 
 This repository starts off with two main branches: `info` and `replicate-for-commit`. The first one contains all the necessary information to get started with the project, while the second contains first few files needed to start working on the project.
 
-![list of branches as of 24 May 2024 UTC](info_files/branch_info.png)
+![list of branches as of 24 May 2024 UTC](md_files/branch_info.png)
 
 Branches replicated from `replicate-for-commit` will have its pre-defined `.devcontainer` which can be spun up at any time with GitHub Codespaces (powered by VS Code).
 
@@ -47,6 +37,17 @@ This repository follows our policies on Code of Conduct. Learn more about our ap
 
 Concerns? You can contact the Squad via [email](mailto:mamanyosquad@outlook.com) or through our [G.Mgr](mailto:jelsa14018@gmail.com).
 
-# License
+<div align="center">
 
-This repository is licensed under [MIT](LICENSE) and [CC-BY-4.0](LICENSE-CONTENT).
+  <br>
+  <br>
+
+  ### _Delving into the universe through the eyes of the Tengu since 2020 💕_
+
+  _Part of **#MamaNyoSquad R&D** since 2024_
+
+  <br>
+
+  Lic. [MIT](LICENSE), [CC-BY 4.0](LICENSE-CONTENT)
+
+</div>
