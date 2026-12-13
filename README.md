@@ -29,7 +29,7 @@ Powered by [nginx](https://nginx.org), necessary files are pre-outlined and can 
 
 Full info about how this works will be in the [documentation](CONTRIBUTING.md).
 
-# Contributing to the Project
+## Contributing to the Project
 
 We're open for collaborations with fellow frontend developers who aim to improve the website! You can check out the following details on how to contribute, preview, and spin your instance in our [documentation](CONTRIBUTING.md).
 
